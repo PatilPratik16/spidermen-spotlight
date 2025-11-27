@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+.main {
+  height: 100%;
+  width: 100%;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+  padding: 20px;
+  background-color: #212121;
+  position: relative;
+}
+.main video {
+  height: 100%;
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.main h1 {
+  font-size: 38px;
+  font-family: monospace;
+  color: orangered; 
+  position: absolute;
+  left: 30px;
+  bottom: 20px;
+}
+:root {
+  --radius: 200px;
+  --x: 200px;
+  --y: 200px;
+}
+.main .spotlight {
+  cursor: pointer;
+  height: 100%;
+  width: 100%;
+  /* radial have first parameter which is radius, then  */
+  background: radial-gradient(
+    var(--radius) at var(--x) var(--y),
+    transparent,
+    black
+  );
+  position: absolute;
+  top: 0;
+  left: 0;
+}
